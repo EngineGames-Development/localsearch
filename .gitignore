@@ -1,0 +1,7 @@
+data/
+.venv/
+__pycache__/
+frontend/node_modules/
+
+node_modules/
+install-log.txt

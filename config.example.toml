@@ -1,0 +1,17 @@
+# Copy to %LOCALAPPDATA%\localsearch\config.toml (or set LOCALSEARCH_CONFIG)
+roots = ["~/Documents", "~/Downloads"]
+ignore = ["*.crdownload", "*.part", "*.tmp", "~$*", ".git/*", "node_modules/*"]
+max_file_mb = 200
+# Multilingual (German + English) model; a German query finds English documents and vice versa.
+# Changing it re-embeds everything on the next run.
+embedding_model = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+semantic = true
+semantic_min_similarity = 0.25
+semantic_relative = 0.7
+fts_tokenizer = "unicode61 remove_diacritics 2"
+# OCR for images and scanned PDFs. "auto" uses Tesseract if installed (best for German),
+# else RapidOCR (uv sync --extra ocr), else file names only.
+ocr_engine = "auto"
+ocr_languages = ["deu", "eng"]
+# tesseract_cmd = 'C:\Program Files\Tesseract-OCR\tesseract.exe'
+port = 7700
